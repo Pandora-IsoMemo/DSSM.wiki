@@ -1,5 +1,5 @@
 - [[ Home ]]
 
 - Usage
-  - [[ Download and Start The App ]]
+  - [[ Getting started ]]
   - [[ How to report bugs ]]
