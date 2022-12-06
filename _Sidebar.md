@@ -1,5 +1,3 @@
 - [[ Home ]]
-
-- Usage
-  - [[ Getting started ]]
-  - [[ How to report bugs ]]
+- [[ Getting started ]]
+- [[ How to report bugs ]]
