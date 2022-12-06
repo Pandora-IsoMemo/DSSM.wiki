@@ -1,1 +1,1 @@
-Welcome to the iso-app wiki!
+Welcome to the iso-app for Pandora & IsoMemo spatiotemporal modeling wiki!
