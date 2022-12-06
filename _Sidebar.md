@@ -1,2 +1,3 @@
-- [[Download and Start The App]]
-- [[How to report bugs]]
+- Usage
+  - [[Download and Start The App]]
+  - [[How to report bugs]]
