@@ -1,4 +1,4 @@
-This wiki is the wiki for Pandora & IsoMemo spatiotemporal modeling App!
+This is the wiki for Pandora & IsoMemo spatiotemporal modeling!
 
 Please take your time and read these instructions carefully.
 
