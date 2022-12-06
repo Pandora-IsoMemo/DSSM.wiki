@@ -1,11 +1,33 @@
+## Install R
+
+- Windows: https://cran.r-project.org/bin/windows/base/
+- MacOS: https://cran.r-project.org/bin/macosx/
+- Linux (Ubuntu): https://cran.r-project.org/bin/linux/ubuntu/
+
 ## Download the app
 
-Run these codes in your local R console:
+Run this code in a local R console
 
-- `options(repos = c(getOption("repos"), PANDORA = "https://Pandora-IsoMemo.github.io/drat/"))`
-- `install.packages("MpiIsoApp")`
+```r
+options(repos = c(getOption("repos"), PANDORA = "https://Pandora-IsoMemo.github.io/drat/"))
+```
+
+Load and Install R Package
+
+```r
+install.packages("MpiIsoApp")
+```
 
 ## Start the app
 
-- `library(MpiIsoApp)`
-- `MpiIsoApp::startApplication()`
+Load and attach package
+
+```r
+library("MpiIsoApp")
+```
+
+Run the app
+
+```r
+MpiIsoApp::startApplication()
+```
