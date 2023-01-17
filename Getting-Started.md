@@ -1,4 +1,4 @@
-If you should run into any problems, please read the **FAQ** and the **How to report bugs** section first!
+If you should run into any problems, please read the [**FAQ**](https://github.com/Pandora-IsoMemo/drat/wiki/FAQ) and the [**How to report bugs**](https://github.com/Pandora-IsoMemo/drat/wiki/How-to-report-bugs) section first!
 
 # Install app in a docker container (preferred)
 
