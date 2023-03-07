@@ -13,7 +13,7 @@ If you should run into any problems, please read the [**FAQ**](https://github.co
 Run this code in a local terminal 
 
 ```
-docker pull ghcr.io/pandora-isomemo/iso-app:main`
+docker pull ghcr.io/pandora-isomemo/iso-app:main
 ```
 
 ## Start the application
