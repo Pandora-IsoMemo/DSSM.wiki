@@ -2,7 +2,7 @@ If you should run into any problems, please read the [**FAQ**](https://github.co
 
 # Install app in a docker container (preferred)
 
-## 1. Install the software Docker. 
+## 1. Install the software Docker
 
 Download installation files from one of the links below and follow installation instructions:
 
