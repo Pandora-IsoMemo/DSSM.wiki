@@ -10,7 +10,7 @@ Download installation files from one of the links below and follow installation 
 * MacOS: https://docs.docker.com/desktop/install/mac-install/
 * Linux: https://docs.docker.com/desktop/install/linux-install/
 
-## 2. Download and install docker image of the app.
+## 2. Download and install docker image of the app
 This image contains all elements necessary for you to run the app from a web browser.
 Run this code in a local terminal 
 
