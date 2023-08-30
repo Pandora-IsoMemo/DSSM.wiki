@@ -1,2 +1,3 @@
 - [[ Home ]]
 - [[ Local install instructions ]]
+- [[ Documentation on features of the "Modeling" tabs ]]
