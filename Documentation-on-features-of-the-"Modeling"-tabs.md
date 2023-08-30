@@ -2,13 +2,15 @@ This section collects model-related documentation on particular features. (It is
 
 # Left panel - data and model options
 
-## Section "Smooth type" (option for AverageR, TimeR and SpreadR models)
+## Section "Smooth type" 
+
+"Smooth type" is an option available for AverageR, TimeR and SpreadR models.
 
 ![image](https://github.com/Pandora-IsoMemo/iso-app/assets/16759098/60333edb-bdd7-4b5f-a20a-4531e3bc6b0a)
 
-When using _planar_ smoothing the map is centered at the Atlantic by default, and it has borders at each side. When having data e.g. at the left and at the right border a model, by default, does not understand that the data is actually close to each other. This might result in estimates that are not consistent at the borders of a map. When having data from the Pacific this fact becomes quite relevant. In this situation, one can apply the option for "border correction for pacific" in order to avoid inconsistencies.
+When using _planar_ smoothing the map is centered at the Atlantic by default, and it has borders at each side. When having data e.g. at the left and at the right border a model, by default, does not understand that the data is actually close to each other. This might result in estimates that are not consistent at the borders of a map. When having data from the Pacific this fact becomes quite relevant. In this situation, one can apply the option for "border correction for pacific" (1) in order to avoid inconsistencies.
 
-### How does “border correction for pacific” (1) work?
+### How does “border correction for pacific” work?
 
 ![image](https://github.com/Pandora-IsoMemo/iso-app/assets/16759098/a7d39de1-89bc-404f-9d06-9b529636c290)
 
@@ -28,7 +30,9 @@ For global data, the recommendation is to use “spherical” modelling where ev
 
 # Right panel - graphic options
 
-## Section "Map Centering" (option for all models except AssignR)
+## Section "Map Centering"
+
+"Map Centering" is an option available for all models except AssignR.
 
 The feature to center the map at the 0th (fig. 1) or at the 160th (fig. 2) meridian just displays another section of the world map. We chose the 160th meridian instead of the 180th meridian to avoid Africa and Europe to be cut at the borders of the map.
 
