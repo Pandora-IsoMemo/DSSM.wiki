@@ -72,7 +72,7 @@ options(repos = c(getOption("repos"), PANDORA = "https://Pandora-IsoMemo.github.
 Load and Install R Package
 
 ```r
-install.packages("MpiIsoApp")
+install.packages("DSSM")
 ```
 
 ## Start the app
@@ -80,11 +80,11 @@ install.packages("MpiIsoApp")
 Load and attach package
 
 ```r
-library("MpiIsoApp")
+library("DSSM")
 ```
 
 Run the app
 
 ```r
-MpiIsoApp::startApplication()
+DSSM::startApplication()
 ```
